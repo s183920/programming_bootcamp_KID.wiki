@@ -15,8 +15,8 @@ Here you will find some introductory exercises which will introduce you to each 
 
 ## Hello world and user inputs
 
-1. Write a Python program that prints Hello World!
-2. Write a Python program that asks for the user's name prints Hello <name>!
+1. Write a Python program that prints `Hello World!`
+2. Write a Python program that asks for the user's name prints `Hello <name>!`
 
 ## Variables and data types
 
