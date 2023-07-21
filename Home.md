@@ -1,1 +1,1 @@
-Welcome to the programming_intro_KID wiki!
+This Wioki will be your guide for the next 3 days and this page will serve to give you a brief introduction to what you can find on each wiki page.
