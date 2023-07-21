@@ -1,1 +1,7 @@
-This Wioki will be your guide for the next 3 days and this page will serve to give you a brief introduction to what you can find on each wiki page.
+This Wiki will be your guide for the next 3 days and this page will serve to give you a brief introduction to what you can find on each wiki page.
+
+- [Getting started](https://github.com/s183920/programming_bootcamp_KID/wiki/Getting-started) contains a guide on how to set up and prepare your laptop for the course.
+- [Topic introductions](https://github.com/s183920/programming_bootcamp_KID/wiki/Topic-introductions) gives a brief introduction to each of the topics in this boot camp.
+- [Introductory exercises](https://github.com/s183920/programming_bootcamp_KID/wiki/Introductory-exercises) has some introductory exercises which are meant to accompany the topic introductions and one should go through these small exercises before moving on to a new topic.
+- [Exercises](https://github.com/s183920/programming_bootcamp_KID/wiki/Exercises) contains exercises that will help you learn the principles.
+- [Tips and tricks](https://github.com/s183920/programming_bootcamp_KID/wiki/Tips-and-tricks) provides some helpful tips and tricks
