@@ -7,3 +7,31 @@ This Wiki will be your guide for the next 3 days and this page will serve to giv
 - [Tips and tricks](https://github.com/s183920/programming_bootcamp_KID/wiki/Tips-and-tricks) provides some helpful tips and tricks
 
 Remember to ask for help if you get stuck on an exercise or if something is unclear to you!
+
+## Preliminary plan
+
+### Day 0
+Please have a look at the [Getting started](https://github.com/s183920/programming_bootcamp_KID/wiki/Getting-started) section and try to complete it before day 1.
+
+### Day 1
+
+- Introduction to programming concepts
+- Variables
+- Conditional statements
+- Loops
+- Data types
+- Setting up Python environment
+
+### Day 2
+- Follow up from day 1
+- Functions and modules
+- Basic data structures
+- Libraries
+- Plotting
+
+### Day 3
+- Follow up from day 2
+- Object-oriented programming (OOP)
+- Possibility for advanced topics
+    - Debuggers
+    - Other advanced topics
