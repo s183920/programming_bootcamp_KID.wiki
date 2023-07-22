@@ -19,11 +19,11 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 - Variables
 - Conditional statements
 - Loops
-- Data types
 - Setting up Python environment
 
 ### Day 2
 - Follow up from day 1
+- Data types
 - Functions and modules
 - Basic data structures
 - Libraries
