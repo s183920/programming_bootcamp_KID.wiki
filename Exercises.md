@@ -18,3 +18,6 @@ Write a Python program that takes in two numbers and prints if their product is 
 ### Exercise 1
 
 Write a function that utilizes args to sum all numeric inputs.
+
+## Exercise ideas not yet formulated
+- First AI: KNN
