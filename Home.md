@@ -35,3 +35,7 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 - Possibility for advanced topics
     - Debuggers
     - Other advanced topics
+
+## Bootcamp Outline
+### Day 1
+- 10.00 - 10.05 Welcome and Introduction
