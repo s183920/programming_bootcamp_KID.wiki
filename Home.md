@@ -46,3 +46,9 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 - 13.00 - 15.00: Work with Robozzle exercises (in Python)
 
 ### Day 2
+- 10.00 - 10.15: Welcome and follow up from day 1
+- 10.15 - 10.30: Introduction to programming concepts
+- 10.30 - 12.00: Work on exercises
+- 12.00 - 12.30: Lunch
+- 12.30 - 13.00: Coding examples
+- 13.00 - 15.00: Work on exercises
