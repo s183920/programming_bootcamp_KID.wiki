@@ -38,4 +38,11 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 
 ## Bootcamp Outline
 ### Day 1
-- 10.00 - 10.05 Welcome and Introduction
+- 10.00 - 10.05: Welcome and Introduction
+- 10.05 - 10.15: Introduction to Robozzle
+- 10.15 - 12.00: Work with Robozzle exercises
+- 12.00 - 12.30: Lunch
+- 12.30 - 13.00: Introduction to Python (lunch)
+- 13.00 - 15.00: Work with Robozzle exercises (in Python)
+
+### Day 2
