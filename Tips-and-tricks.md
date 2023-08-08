@@ -1,4 +1,18 @@
 Here we give you a few tips and tricks!
+# Python Cheat Sheet
+
+## Basic Concepts
+
+### Comments
+Use comments to add explanations in your code.
+```python
+# This is a single-line comment
+
+"""
+This is a multi-line comment.
+You can write multiple lines here.
+"""
+
 
 ## Notation
 
@@ -12,5 +26,6 @@ you should replace it with something like
 ```python
 print("Hello my name is John!")
 ```
+
 
 ## Debuggers
