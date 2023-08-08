@@ -47,8 +47,12 @@ Create a simple text-based game of snake
 - Use emoji package to insert a snake
 - Prompt user for the board size at the beginning (e.g. 10x10)
 - At each turn you must prompt the user for a move using "a", "d", "w" and "s" for left, right, up and down.
-- Extra: Make the game end for an invalid move, i.e. moving outside the board
-- Extra: Add a random element, such that the direction will be random a percentage of the times.
+
+Ideas for extra features:
+- Make the game end for an invalid move, i.e. moving outside the board
+- Add a random element, such that the direction will be random a percentage of the time.
+- Calculate the time it takes to complete the game, e.g. collect 10 apples
+- Keep a local file with the high score and check if the user got a new highscore.
 
 ## Expert
 
