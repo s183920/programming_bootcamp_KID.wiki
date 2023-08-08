@@ -21,9 +21,14 @@ Write a small program which allows you to play Rock, Scissor, Paper against your
 4. Define a keyword that ends the game. The game should continue until this keyword is entered by the user and the final score should be shown (i.e. how many wins for the user, computer and the number of ties) 
 
 
-
 ### Exercise 3 - Hangman
-
+Write a Python program that can play Hangman. This can be broken up into several parts.
+1. Randomly choose a string from a predefined list of strings. This will be the string that the player guesses.
+2. Have the user enter single characters and check if these are present in the randomly selected string.
+3. If the character is present in the string, remove all instances of the character from the string (Hint: Look up Python string methods)
+4. If not, have a counter go up that counts toward some threshold where the player will lose the game.
+5. The player wins if the string ends up being empty, i.e. they have guessed all the characters in the string
+6. The player loses if the counter counting incorrect guesses goes beyond a certain threshold, i.e. number of body parts drawn on the Hangman.
 
 ## Exercise ideas not yet formulated
 - First AI: KNN
