@@ -11,8 +11,19 @@ Most exercises can be found in [CodeJudge](https://dtu.codejudge.net/bootcamp-20
 ## Expert
 
 ### Exercise 1
-
 Write a function that utilizes args to sum all numeric inputs.
+
+### Exercise 2 - Rock, Scissor, Paper
+Write a small program which allows you to play Rock, Scissor, Paper against your computer. You should use a while loop, a few conditional statements and a random number generator for this to work. The user should select an option from a list of three and the computer selects randomly. Extend the program to do the following
+1. Make sure the program asks the user again if he chooses an option that is not available
+2. The program should end by showing what each player chose and who won
+3. Ask the user to play best out of x games, the game ends when a player has won x/2+½ games
+4. Define a keyword that ends the game. The game should continue until this keyword is entered by the user and the final score should be shown (i.e. how many wins for the user, computer and the number of ties) 
+
+
+
+### Exercise 3 - Hangman
+
 
 ## Exercise ideas not yet formulated
 - First AI: KNN
