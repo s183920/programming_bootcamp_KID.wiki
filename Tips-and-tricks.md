@@ -1,4 +1,13 @@
 Here we give you a few tips and tricks!
+
+# Helpful ressources
+It is easy to get stuck when you try to create a new program and sometimes you have to search for help online. Here is a list of some helpful ressources:
+
+- Google
+- stackoverflow.com
+- ChatGPT
+- Package documentation (google the name of the package you imported)
+
 # Python Cheat Sheet
 
 ## Basic Concepts
