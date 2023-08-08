@@ -8,6 +8,7 @@ It is easy to get stuck when you try to create a new program and sometimes you h
 - ChatGPT
 - Package documentation (google the name of the package you imported)
 
+We have also provided a Cheat Sheet for you with a list of the most basic Python commands: Find it [Here](https://github.com/s183920/programming_bootcamp_KID/wiki/Cheat-Sheet)
 # Python Cheat Sheet
 
 ## Basic Concepts
