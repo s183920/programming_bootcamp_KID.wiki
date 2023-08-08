@@ -8,7 +8,7 @@ This Wiki will be your guide for the next 3 days and this page will serve to giv
 
 Remember to ask for help if you get stuck on an exercise or if something is unclear to you!
 
-## Preliminary plan
+## Daily content
 
 ### Day 0
 Please have a look at the [Getting started](https://github.com/s183920/programming_bootcamp_KID/wiki/Getting-started) section and try to complete it before day 1.
@@ -26,13 +26,13 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 - Data types
 - Functions and modules
 - Basic data structures
-- Libraries
-- Plotting
 
 ### Day 3
 - Follow up from day 2
-- Object-oriented programming (OOP)
+- Libraries
+- Plotting
 - Possibility for advanced topics
+    - Object-oriented programming (OOP)
     - Debuggers
     - Other advanced topics
 
@@ -59,4 +59,4 @@ Please have a look at the [Getting started](https://github.com/s183920/programmi
 - 10.30 - 12.00: Work on exercises
 - 12.00 - 12.30: Lunch
 - 12.30 - 14.45: Work on exercises
-- 14.45 - 15.00: Evaluation and good-byes.
+- 14.45 - 15.00: Evaluation and goodbyes.
