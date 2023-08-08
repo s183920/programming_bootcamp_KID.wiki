@@ -29,7 +29,7 @@ If the terminal is very new to you and you don't feel sure about the installatio
 
 ## Getting an IDE
 
-An IDE is used for editting code. This can be as simple as a basic text editor like Notepad. However, you would typically like to get help on various aspects such as syntax when editting code.
+An [IDE (integrated development environment](https://en.wikipedia.org/wiki/Integrated_development_environment) is used for editting code. This can be as simple as a basic text editor like Notepad. However, you would typically like to get help on various aspects such as syntax when editting code.
 
 For this course we recommend installing [VSCode](https://code.visualstudio.com/download).
 
