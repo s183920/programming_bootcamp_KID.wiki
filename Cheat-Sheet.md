@@ -153,7 +153,7 @@ Insert values into a string.
 ```python
 name = "Alice"
 age = 25
-info = `My name is ${name} and I am ${age} years old.`
+info = f`My name is {name} and I am {age} years old.`
 ```
 
 ## Libraries
