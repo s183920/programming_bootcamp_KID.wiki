@@ -22,6 +22,3 @@ you should replace it with something like
 ```python
 print("Hello my name is John!")
 ```
-
-
-## Debuggers
