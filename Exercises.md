@@ -27,13 +27,11 @@ Write a Python program that can play Hangman. This can be broken up into several
 5. The player wins if the string ends up being empty, i.e. they have guessed all the characters in the string
 6. The player loses if the counter counting incorrect guesses goes beyond a certain threshold, i.e. number of body parts drawn on the Hangman.
 
+### Shopping List
+Build a shopping list program where the user can add, remove, and display items. Use a list to store the items and provide a simple menu interface using the print function.
+
 ## Expert
 
 These exercises are more challenging and you may not be introduced to the methods necessary for solving the task. To complete the exercises you can therefore be forced to use the internet. This is very common in programming.
 
-### Exercise 1
-Write a function that utilizes args to sum all numeric inputs.
 
-
-## Exercise ideas not yet formulated
-- First AI: KNN
