@@ -30,6 +30,26 @@ Write a Python program that can play Hangman. This can be broken up into several
 ### Shopping List
 Build a shopping list program where the user can add, remove, and display items. Use a list to store the items and provide a simple menu interface using the print function.
 
+### Tic, tac, toe
+
+Create a simple game of tic, tac, toe:
+- Prompt the two players for their name
+- At each turn write whose turn it is and whether they are "x" or "o"
+- Prompt the user for which cell they want to place their next symbol in
+- Show the board after each turn
+- After each turn, you must check if someone has won
+- End game if someone wins or it is a draw
+
+### Snake
+
+Create a simple text-based game of snake
+
+- Use emoji package to insert a snake
+- Prompt user for the board size at the beginning (e.g. 10x10)
+- At each turn you must prompt the user for a move using "a", "d", "w" and "s" for left, right, up and down.
+- Extra: Make the game end for an invalid move, i.e. moving outside the board
+- Extra: Add a random element, such that the direction will be random a percentage of the times.
+
 ## Expert
 
 These exercises are more challenging and you may not be introduced to the methods necessary for solving the task. To complete the exercises you can therefore be forced to use the internet. This is very common in programming.
