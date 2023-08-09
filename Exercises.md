@@ -32,13 +32,9 @@ Build a shopping list program where the user can add, remove, and display items.
 
 ### Tic, tac, toe
 
-Create a simple game of tic, tac, toe:
-- Prompt the two players for their name
-- At each turn write whose turn it is and whether they are "x" or "o"
-- Prompt the user for which cell they want to place their next symbol in
-- Show the board after each turn
-- After each turn, you must check if someone has won
-- End game if someone wins or it is a draw
+Extend your code judge solution. You can fx:
+- Insert emoji symbols
+- Modularize the code (create some functions and put them in a separate file called "tictactoe_tools.py"
 
 ### Snake
 
