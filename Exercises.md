@@ -74,6 +74,7 @@ Select your favorite color with https://image-color-picker.com/hex-code-picker a
 Add a grid to your plot
 Your plot could end up looking something like this, but try to be creative with the different parts of the plot
 ![](https://i.ibb.co/fNvBpbZ/image5.png)
+
 ### Scatter: 
 create n=20 x-values equally separated in the interval [2,5]. (hint: check out np.linspace() )
 create a line with intercept 2 and slope 2.5 (hint: y = x * 2.5 +2)
@@ -90,6 +91,7 @@ It could end up looking like this:
 ### Bar plots: 
 Make a plot similar to this one (the height of the bars will differ):
 ![](https://i.ibb.co/r0nwFMg/image4.png)
+
 Define x as a list of the numbers from 0 to 5
 Define y as a list of 6 numbers between 1 and 10
 Make a bar plot with y as the height of the bars
@@ -99,7 +101,8 @@ Make a bar plot of the number of occurences. The bar plot should have appropriat
 Think about whether the words “The” and “the” should be counted as the same word or two different words
 the final plot could look something like this:
 ![](https://i.ibb.co/7QHBStn/image3.png)
-Advanced: Plot a Pride Rainbow (hint: use a sine function and appropriate colors):
+
+### Advanced: Plot a Pride Rainbow (hint: use a sine function and appropriate colors):
 ![](https://i.ibb.co/ZJPzfyZ/image2.png)
 	
 
