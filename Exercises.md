@@ -59,7 +59,7 @@ Ideas for extra features:
 
 ## Data Science
 
-### 1
+### Packages
 Ensure that you have installed matplotlib by typing “import matplotlib.pyplot as plt” as well as “import numpy as np”
 
 ### Line plots:
@@ -85,10 +85,11 @@ Plot both scatter plots in one plot.
 Make the plot nice using grid, colors, titles etc. (hint: you can also adjust the size and shape of the dots https://matplotlib.org/stable/api/markers_api.html )
 Try to adjust the ‘alpha’-value of the dots to make it even more nicer.
 It could end up looking like this:
+![](https://i.ibb.co/M1Y6fST/image6.png)
 
-Bar plots: 
+### Bar plots: 
 Make a plot similar to this one (the height of the bars will differ):
-
+![](https://i.ibb.co/r0nwFMg/image4.png)
 Define x as a list of the numbers from 0 to 5
 Define y as a list of 6 numbers between 1 and 10
 Make a bar plot with y as the height of the bars
@@ -97,9 +98,9 @@ Advanced: Make a python program that takes a sentence and counts the number of t
 Make a bar plot of the number of occurences. The bar plot should have appropriate axis-labels, tick-labels, title
 Think about whether the words “The” and “the” should be counted as the same word or two different words
 the final plot could look something like this:
-
+![](https://i.ibb.co/7QHBStn/image3.png)
 Advanced: Plot a Pride Rainbow (hint: use a sine function and appropriate colors):
-
+![](https://i.ibb.co/ZJPzfyZ/image2.png)
 	
 
 
