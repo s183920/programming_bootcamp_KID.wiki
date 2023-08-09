@@ -56,6 +56,55 @@ Ideas for extra features:
     - `get_cell_from_action(self, action)` which takes in an action (a, w, s or d) and returns the cell that the player is moved to
     - other methods can be added to further modularize the code and add new features 
 
+
+## Data Science
+
+### 1
+Ensure that you have installed matplotlib by typing “import matplotlib.pyplot as plt” as well as “import numpy as np”
+
+### Line plots:
+Make a line plot (plt.plot(x,y)) with the values from 0 to 99 on both the y and x axes 
+Change y to have random values (hint: look up np.random.rand(n) or some other np.random function)
+You can also try to create a sine curve, by changing the value of y to the sine of x
+Add a title to your plot
+Add axis titles to your plot
+Change the color of your plot
+Start by using a string such as “red”
+Select your favorite color with https://image-color-picker.com/hex-code-picker and copy the hex code
+Add a grid to your plot
+Your plot could end up looking something like this, but try to be creative with the different parts of the plot
+![](https://ibb.co/1X6hq3B)
+
+### Scatter: 
+create n=20 x-values equally separated in the interval [2,5]. (hint: check out np.linspace() )
+create a line with intercept 2 and slope 2.5 (hint: y = x * 2.5 +2)
+plot the line as a scatterplot using plt.scatter(x,y)
+Now add some noise to the y values using np.random.normal() (hint: y + np.random.normal(mu, sigma, n) … You can adjust the variance by increasing/decreasing sigma, give it a try)
+Plot the scatter plot again and play around with colors and axis as in exercise 2.
+Now, create n=20 new x-values equally separated in the interval [4,8] and create a line with an intercept of -1 and slop 1.3. 
+Plot both scatter plots in one plot.
+Make the plot nice using grid, colors, titles etc. (hint: you can also adjust the size and shape of the dots https://matplotlib.org/stable/api/markers_api.html )
+Try to adjust the ‘alpha’-value of the dots to make it even more nicer.
+It could end up looking like this:
+
+Bar plots: 
+Make a plot similar to this one (the height of the bars will differ):
+
+Define x as a list of the numbers from 0 to 5
+Define y as a list of 6 numbers between 1 and 10
+Make a bar plot with y as the height of the bars
+Change the names of the ticks on the x-axis to start with the value 1
+Advanced: Make a python program that takes a sentence and counts the number of times each word occurs in the sentence
+Make a bar plot of the number of occurences. The bar plot should have appropriate axis-labels, tick-labels, title
+Think about whether the words “The” and “the” should be counted as the same word or two different words
+the final plot could look something like this:
+
+Advanced: Plot a Pride Rainbow (hint: use a sine function and appropriate colors):
+
+	
+
+
+
 ## Expert
 
 These exercises are more challenging and you may not be introduced to the methods necessary for solving the task. To complete the exercises you can therefore be forced to use the internet. This is very common in programming.
