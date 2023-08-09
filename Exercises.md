@@ -53,6 +53,12 @@ Ideas for extra features:
 - Add a random element, such that the direction will be random a percentage of the time.
 - Calculate the time it takes to complete the game, e.g. collect 10 apples
 - Keep a local file with the high score and check if the user got a new highscore.
+- (**advanced**) Write the game as a class with at least the methods:
+    - `is_highscore(self, time)` which returns True if the time is a new high score
+    - `new_game(self)` which plays a new game
+    - `load_prev_games(self, path)` which takes the path to a file with saved scores and loads them into the class
+    - `get_cell_from_action(self, action)` which takes in an action (a, w, s or d) and returns the cell that the player is moved to
+    - other methods can be added to further modularize the code and add new features 
 
 ## Expert
 
