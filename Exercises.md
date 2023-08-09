@@ -73,8 +73,7 @@ Start by using a string such as “red”
 Select your favorite color with https://image-color-picker.com/hex-code-picker and copy the hex code
 Add a grid to your plot
 Your plot could end up looking something like this, but try to be creative with the different parts of the plot
-![](https://ibb.co/1X6hq3B)
-
+![](https://i.ibb.co/fNvBpbZ/image5.png)
 ### Scatter: 
 create n=20 x-values equally separated in the interval [2,5]. (hint: check out np.linspace() )
 create a line with intercept 2 and slope 2.5 (hint: y = x * 2.5 +2)
