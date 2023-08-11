@@ -67,7 +67,7 @@ The user interface could look something like this:
 ```
 1. View highscores
 2. Play Guess the number
-3. Play Tic tac toe
+3. Play Hangman
 4. Exit
 
 Enter a number: 
