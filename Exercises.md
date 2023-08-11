@@ -56,6 +56,22 @@ Ideas for extra features:
     - `get_cell_from_action(self, action)` which takes in an action (a, w, s or d) and returns the cell that the player is moved to
     - other methods can be added to further modularize the code and add new features 
 
+### Game collection
+- Implement at least 1 of the games above
+- Create a function for each of your games that starts the game and returns a score
+- Create a simple user interface where the user can choose one of the games to play
+- Keep a dictionary of high scores and update it whenever someone beats the high score of the game
+
+The user interface could look something like this:
+
+```
+1. View highscores
+2. Play Guess the number
+3. Play Tic tac toe
+4. Exit
+
+Enter a number: 
+```
 
 ## Data Science
 
